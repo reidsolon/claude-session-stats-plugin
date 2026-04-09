@@ -1,0 +1,14 @@
+{
+  "name": "claude-session-stats",
+  "owner": {
+    "name": "Reid Solon"
+  },
+  "plugins": [
+    {
+      "name": "session-stats",
+      "source": "./",
+      "description": "Track and display agent/skill invocation stats per session with a dashboard-style /session-stats command",
+      "version": "1.0.0"
+    }
+  ]
+}
