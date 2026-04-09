@@ -1,0 +1,11 @@
+{
+  "name": "session-stats",
+  "version": "1.0.0",
+  "description": "Track and display agent/skill invocation stats per session with a dashboard-style /session-stats command",
+  "author": {
+    "name": "Reid Solon"
+  },
+  "license": "MIT",
+  "keywords": ["session", "stats", "agents", "skills", "analytics", "monitoring"],
+  "hooks": "./hooks/hooks.json"
+}
